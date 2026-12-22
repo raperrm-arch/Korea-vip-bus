@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raperrm-arch.github.io/korea-vip-bus/sitemap.xml
