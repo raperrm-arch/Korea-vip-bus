@@ -2,7 +2,7 @@
 
 One-page English website for a private 28-seater VIP limousine charter bus service based in Seoul & Gyeonggi, South Korea.
 
-- **Live site:** https://raperrm-arch.github.io/korea-vip-bus/
+- **Live site:** https://raperrm-arch.github.io/Korea-vip-bus/
 - **Service:** Airport transfers (ICN / GMP), artist & VIP protocol, fan meeting transport, corporate travel, and private Korea tours
 - **Vehicle:** 2025 28-seater VIP limousine coach (wide reclining seats, USB charging, Wi-Fi, refrigerator, AED on board)
 - **Languages:** English, Japanese (basic), Korean
